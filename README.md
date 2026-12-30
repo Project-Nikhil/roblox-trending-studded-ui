@@ -15,8 +15,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)](https://create.roblox.com/)
 [![Language](https://img.shields.io/badge/Language-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
-[![Icons](https://img.shields.io/badge/Custom_Icons-13_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
-[![Templates](https://img.shields.io/badge/Blank_Templates-30_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
+[![Icons](https://img.shields.io/badge/Custom_Icons-18_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
+[![Templates](https://img.shields.io/badge/Blank_Templates-43_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
 [![Guide](https://img.shields.io/badge/Design_Guide-6--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
@@ -77,16 +77,18 @@ Trending_Studded_UI_Pack/
 ├── CozyAdminClient.luau             # Lag-free English Admin Panel UI (F2 / right-side ADMIN button)
 ├── CozyAdminServer.luau             # Rate-limited, Creator-only server handler + auto RemoteEvent
 ├── PixelAdminKit.rbxm               # Bonus drop-in Roblox Studio model
-├── icons/                           # 13 crisp 256×256 transparent PNGs ready to re-upload
-│   ├── coin.png   · shop.png    · inventory.png · weapons.png
-│   ├── tasks.png  · settings.png · special.png  · gems.png
-│   └── gift.png   · rebirth.png · codes.png     · spin.png · vip.png
-├── templates/                       # 30 blank glossy & event UI PNG templates (drag & drop!)
+├── icons/                           # 18 crisp 256×256 transparent PNGs ready to re-upload
+│   ├── coin.png   · shop.png    · inventory.png · weapons.png · tasks.png
+│   ├── settings.png · special.png · gems.png    · gift.png    · rebirth.png
+│   ├── codes.png  · spin.png    · vip.png       · group.png   · cash_stack.png
+│   └── clock.png  · egg.png     · index_book.png
+├── templates/                       # 43 blank glossy, studded & event UI PNG templates
 │   ├── buttons/                     # 8 slanted cartoon button bases (red→pink)
 │   ├── banners/                     # 4 wide slanted banner pills (red, gold, cyan, green)
 │   ├── panels/                      # 4 glass-studded window frames (cyan, purple, green, dark)
 │   ├── badges/                      # 4 status badges (!, +, check, red dot)
-│   └── event_ui/                    # 10 striped headers, tabs, gloss-slash pills & toggles
+│   ├── event_ui/                    # 10 striped headers, tabs, gloss-slash pills & toggles
+│   └── profile_group/               # 13 Profile & Group Reward templates (stat bars, 3D buttons, chips, ring)
 └── docs/
     ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 6-page editorial design system + AI prompt library
     ├── daily_rewards_showcase.jpg
@@ -213,17 +215,24 @@ Every component uses a consistent **bright-top → saturated-bottom** two-stop g
 | <img src="icons/codes.png" width="44" /> | **Codes** | [`icons/codes.png`](icons/codes.png) | `rbxassetid://80522199510092` | Bonus giveaway icon |
 | <img src="icons/spin.png" width="44" /> | **Spin Wheel** | [`icons/spin.png`](icons/spin.png) | `rbxassetid://121315388696887` | Bonus giveaway icon |
 | <img src="icons/vip.png" width="44" /> | **VIP Crown** | [`icons/vip.png`](icons/vip.png) | `rbxassetid://111932772853292` | Bonus giveaway icon |
+| <img src="icons/group.png" width="44" /> | **Group / Team** | [`icons/group.png`](icons/group.png) | *Upload to own* | Original vector PNG |
+| <img src="icons/cash_stack.png" width="44" /> | **Cash Stack** | [`icons/cash_stack.png`](icons/cash_stack.png) | *Upload to own* | Original vector PNG |
+| <img src="icons/clock.png" width="44" /> | **Playtime Clock** | [`icons/clock.png`](icons/clock.png) | *Upload to own* | Original vector PNG |
+| <img src="icons/egg.png" width="44" /> | **Spotted Egg** | [`icons/egg.png`](icons/egg.png) | *Upload to own* | Original vector PNG |
+| <img src="icons/index_book.png" width="44" /> | **Index Book** | [`icons/index_book.png`](icons/index_book.png) | *Upload to own* | Original vector PNG |
 
 ---
 
 ## 🎁 Blank UI Templates Pack
 
-Need custom buttons or windows for your own game? Drop any icon or text right onto these **30 blank transparent PNG templates** in Photoshop, Photopea, Canva, Figma, or Roblox Studio:
+Need custom buttons or windows for your own game? Drop any icon or text right onto these **43 blank transparent PNG templates** in Photoshop, Photopea, Canva, Figma, or Roblox Studio:
 
 <div align="center">
   <img src="docs/templates_preview.png" alt="20 Blank Cartoon & Glass-Studded UI Templates" width="100%" />
   <br /><br />
   <img src="docs/event_templates_preview.png" alt="10 Original Event / Quest / Settings UI Templates" width="100%" />
+  <br /><br />
+  <img src="docs/profile_group_preview.png" alt="13 Profile & Group Reward Templates + 5 Original Icons" width="100%" />
 </div>
 
 | Category | Folder | Count | What's Included |
@@ -233,6 +242,7 @@ Need custom buttons or windows for your own game? Drop any icon or text right on
 | **Glass Windows** | [`templates/panels/`](templates/panels) | `4` | Semi-transparent studded windows with ribbon headers (`cyan`, `purple`, `green`, `dark`) |
 | **Status Badges** | [`templates/badges/`](templates/badges) | `4` | Chunky glossy alert (`!`), add (`+`), checkmark (`✓`), and red dot badges |
 | **Event / Quest / Settings** | [`templates/event_ui/`](templates/event_ui) | `10` | 4 diagonal-stripe headers (`red`, `orange`, `cyan`, `gold`), active/inactive pill tabs, gloss-slash `CLAIM` / `LOCKED` pills & sleek dark `ON`/`OFF` toggles |
+| **Profile & Group Reward** | [`templates/profile_group/`](templates/profile_group) | `13` | Green studded header, gold avatar ring, 5 glossy stat bars (`green`, `orange`, `blue`, `cyan`, `purple`), 3 thick-lipped 3D CTA buttons & 3 reward chips |
 
 ---
 
