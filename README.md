@@ -16,7 +16,7 @@
 [![Language](https://img.shields.io/badge/Language-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
 [![Icons](https://img.shields.io/badge/Custom_Icons-18_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
-[![Templates](https://img.shields.io/badge/Blank_Templates-43_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
+[![Templates](https://img.shields.io/badge/Blank_Templates-54_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
 [![Guide](https://img.shields.io/badge/Design_Guide-7--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
@@ -88,8 +88,10 @@ Trending_Studded_UI_Pack/
 │   ├── panels/                      # 4 glass-studded window frames (cyan, purple, green, dark)
 │   ├── badges/                      # 4 status badges (!, +, check, red dot)
 │   ├── event_ui/                    # 10 striped headers, tabs, gloss-slash pills & toggles
-│   └── profile_group/               # 13 Profile & Group Reward templates (stat bars, 3D buttons, chips, ring)
+│   ├── profile_group/               # 13 Profile & Group Reward templates (stat bars, 3D buttons, chips, ring)
+│   └── admin/                       # 11 Admin Panel frames, announce banner & 7 action buttons
 ├── references/                      # 7 layout reference screenshots + placement guide README
+│   └── admin/                       # Live Admin Panel & broadcast banner references
 └── docs/
     ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 7-page editorial design system + templates & AI prompts
     ├── daily_rewards_showcase.jpg
@@ -244,6 +246,7 @@ Need custom buttons or windows for your own game? Drop any icon or text right on
 | **Status Badges** | [`templates/badges/`](templates/badges) | `4` | Chunky glossy alert (`!`), add (`+`), checkmark (`✓`), and red dot badges |
 | **Event / Quest / Settings** | [`templates/event_ui/`](templates/event_ui) | `10` | 4 diagonal-stripe headers (`red`, `orange`, `cyan`, `gold`), active/inactive pill tabs, gloss-slash `CLAIM` / `LOCKED` pills & sleek dark `ON`/`OFF` toggles |
 | **Profile & Group Reward** | [`templates/profile_group/`](templates/profile_group) | `13` | Green studded header, gold avatar ring, 5 glossy stat bars (`green`, `orange`, `blue`, `cyan`, `purple`), 3 thick-lipped 3D CTA buttons & 3 reward chips |
+| **Admin Panel Pack** | [`templates/admin/`](templates/admin) | `11` | Complete dark studded panel frame, header, body, purple-to-cyan announce banner & 7 action button bases ([live refs](references/admin/README.md)) |
 
 > 👀 Not sure which template goes where? Check the **[`references/` placement guide](references/README.md)** with 7 annotated layout screenshots!
 
