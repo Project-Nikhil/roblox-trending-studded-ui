@@ -17,7 +17,7 @@
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
 [![Icons](https://img.shields.io/badge/Custom_Icons-18_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
 [![Templates](https://img.shields.io/badge/Blank_Templates-43_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
-[![Guide](https://img.shields.io/badge/Design_Guide-6--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
+[![Guide](https://img.shields.io/badge/Design_Guide-7--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
 <br />
@@ -90,7 +90,7 @@ Trending_Studded_UI_Pack/
 │   ├── event_ui/                    # 10 striped headers, tabs, gloss-slash pills & toggles
 │   └── profile_group/               # 13 Profile & Group Reward templates (stat bars, 3D buttons, chips, ring)
 └── docs/
-    ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 6-page editorial design system + AI prompt library
+    ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 7-page editorial design system + templates & AI prompts
     ├── daily_rewards_showcase.jpg
     ├── ui_kit_modal.jpg
     ├── icons_preview.png
@@ -270,7 +270,7 @@ Layer z      →  Interactive Button  (TextButton · UIStroke Border · UICorner
 <div align="center">
 
 ### 📘 Want the Printable Design System & AI Prompt Library?
-Open **[`docs/Studded_Cartoon_UI_Theme_Guide.pdf`](docs/Studded_Cartoon_UI_Theme_Guide.pdf)** — 6 full pages of dark-cover editorial polish, color swatches, embedded icon previews, motion specs, and copy-paste prompts.
+Open **[`docs/Studded_Cartoon_UI_Theme_Guide.pdf`](docs/Studded_Cartoon_UI_Theme_Guide.pdf)** — 7 full pages of dark-cover editorial polish, color swatches, embedded icon previews, all 43 blank templates, motion specs, and copy-paste prompts.
 
 <br />
 
