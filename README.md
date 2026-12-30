@@ -15,7 +15,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)](https://create.roblox.com/)
 [![Language](https://img.shields.io/badge/Language-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
-[![Icons](https://img.shields.io/badge/Custom_Icons-7_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
+[![Icons](https://img.shields.io/badge/Custom_Icons-13_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
 [![Guide](https://img.shields.io/badge/Design_Guide-6--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
@@ -42,8 +42,8 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/icons_preview.png" alt="7 Custom Cartoon Icons" width="100%" />
-      <br /><sub><b>7 Custom 256×256 PNG Icons</b> — Anti-aliased transparent cutouts, zero fringe</sub>
+      <img src="docs/icons_preview.png" alt="13 Custom Cartoon Icons" width="100%" />
+      <br /><sub><b>13 Custom 256×256 PNG Icons</b> — Anti-aliased transparent cutouts, zero fringe</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/admin_panel_preview.jpg" alt="Studded Admin Panel" width="100%" />
@@ -76,14 +76,10 @@ Trending_Studded_UI_Pack/
 ├── CozyAdminClient.luau             # Lag-free English Admin Panel UI (F2 / right-side ADMIN button)
 ├── CozyAdminServer.luau             # Rate-limited, Creator-only server handler + auto RemoteEvent
 ├── PixelAdminKit.rbxm               # Bonus drop-in Roblox Studio model
-├── icons/                           # 7 crisp 256×256 transparent PNGs ready to re-upload
-│   ├── coin.png
-│   ├── shop.png
-│   ├── inventory.png
-│   ├── weapons.png
-│   ├── tasks.png
-│   ├── settings.png
-│   └── special.png
+├── icons/                           # 13 crisp 256×256 transparent PNGs ready to re-upload
+│   ├── coin.png   · shop.png    · inventory.png · weapons.png
+│   ├── tasks.png  · settings.png · special.png  · gems.png
+│   └── gift.png   · rebirth.png · codes.png     · spin.png · vip.png
 └── docs/
     ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 6-page editorial design system + AI prompt library
     ├── daily_rewards_showcase.jpg
@@ -204,6 +200,12 @@ Every component uses a consistent **bright-top → saturated-bottom** two-stop g
 | <img src="icons/tasks.png" width="44" /> | **Tasks** | [`icons/tasks.png`](icons/tasks.png) | `rbxassetid://94723286387666` | Hover tilt + icon hop |
 | <img src="icons/settings.png" width="44" /> | **Settings** | [`icons/settings.png`](icons/settings.png) | `rbxassetid://86595996583837` | Smooth 360° continuous spin |
 | <img src="icons/special.png" width="44" /> | **Special Moves** | [`icons/special.png`](icons/special.png) | `rbxassetid://112638109966958` | Floating idle bob |
+| <img src="icons/gems.png" width="44" /> | **Gems** | [`icons/gems.png`](icons/gems.png) | `rbxassetid://98694643726800` | Bonus giveaway icon |
+| <img src="icons/gift.png" width="44" /> | **Gift** | [`icons/gift.png`](icons/gift.png) | `rbxassetid://118606709876532` | Bonus giveaway icon |
+| <img src="icons/rebirth.png" width="44" /> | **Rebirth** | [`icons/rebirth.png`](icons/rebirth.png) | `rbxassetid://124439099188098` | Bonus giveaway icon |
+| <img src="icons/codes.png" width="44" /> | **Codes** | [`icons/codes.png`](icons/codes.png) | `rbxassetid://80522199510092` | Bonus giveaway icon |
+| <img src="icons/spin.png" width="44" /> | **Spin Wheel** | [`icons/spin.png`](icons/spin.png) | `rbxassetid://121315388696887` | Bonus giveaway icon |
+| <img src="icons/vip.png" width="44" /> | **VIP Crown** | [`icons/vip.png`](icons/vip.png) | `rbxassetid://111932772853292` | Bonus giveaway icon |
 
 ---
 
