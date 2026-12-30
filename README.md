@@ -74,7 +74,11 @@ Trending_Studded_UI_Pack/
 ├── TrendingStuddedPackClient.luau   # 5-panel Glass-Studded pack (Daily, Settings, Gift, Confirm, Rebirth)
 ├── CartoonIconButtonsClient.luau    # 7 custom cartoon icon buttons + sheen sweep, bob, spin & popups
 ├── CartoonUIKitClient.luau          # 7-system showcase kit (rarity cards, bars, toggles, slider, 3D tag)
-├── CozyAdminClient.luau             # Lag-free English Admin Panel UI (F2 / right-side ADMIN button)
+├── BirthdayAdminClient.luau         # Side-menu Admin Panel (MAIN | WEATHER 5 AM Blue Hour | ANNOUNCE)
+├── BirthdayAdminServer.luau         # Timed server-wide 5 AM Blue Hour + Creator-locked admin handler
+├── BirthdayWindowManager.luau       # Mutual-exclusion modal manager (watches ScreenGui.Enabled)
+├── MainHUDJuiceClient.luau          # UIScale bounce, tilt, spinning Settings gear & pulsing VIP badge
+├── CozyAdminClient.luau             # Compact English Admin Panel UI (F2 / right-side ADMIN button)
 ├── CozyAdminServer.luau             # Rate-limited, Creator-only server handler + auto RemoteEvent
 ├── PixelAdminKit.rbxm               # Bonus drop-in Roblox Studio model
 ├── icons/                           # 18 crisp 256×256 transparent PNGs ready to re-upload
@@ -146,7 +150,10 @@ Create a **`LocalScript`** for each file you want and paste its contents:
 1. `TrendingStuddedPackClient.luau` — 5-panel Glass-Studded Cyan/Purple pack
 2. `CartoonIconButtonsClient.luau` — 7 animated cartoon icon buttons + currency bar
 3. `CartoonUIKitClient.luau` — Full 7-system UI showcase modal + 3D `BillboardGui` / `Highlight`
-4. `CozyAdminClient.luau` — Admin Panel client *(requires Step 2)*
+4. `BirthdayAdminClient.luau` — Side-menu Admin Panel (`MAIN` | `WEATHER` | `ANNOUNCE`, *requires `BirthdayAdminServer.luau`*)
+5. `BirthdayWindowManager.luau` — Mutual-exclusion modal manager (zero overlapping windows)
+6. `MainHUDJuiceClient.luau` — Snappy bounce, hover tilt, spinning gear & pulsing `VIP` badge
+7. `CozyAdminClient.luau` — Compact Admin Panel client *(requires `CozyAdminServer.luau`)*
 
 </details>
 
