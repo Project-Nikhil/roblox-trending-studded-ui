@@ -16,6 +16,7 @@
 [![Language](https://img.shields.io/badge/Language-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
 [![Icons](https://img.shields.io/badge/Custom_Icons-13_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
+[![Templates](https://img.shields.io/badge/Blank_Templates-20_PNGs-EC4899?style=for-the-badge)](#-blank-ui-templates-pack)
 [![Guide](https://img.shields.io/badge/Design_Guide-6--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
@@ -80,6 +81,11 @@ Trending_Studded_UI_Pack/
 │   ├── coin.png   · shop.png    · inventory.png · weapons.png
 │   ├── tasks.png  · settings.png · special.png  · gems.png
 │   └── gift.png   · rebirth.png · codes.png     · spin.png · vip.png
+├── templates/                       # 20 blank glossy studded PNG templates (drag & drop!)
+│   ├── buttons/                     # 8 slanted cartoon button bases (red→pink)
+│   ├── banners/                     # 4 wide slanted banner pills (red, gold, cyan, green)
+│   ├── panels/                      # 4 glass-studded window frames (cyan, purple, green, dark)
+│   └── badges/                      # 4 status badges (!, +, check, red dot)
 └── docs/
     ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 6-page editorial design system + AI prompt library
     ├── daily_rewards_showcase.jpg
@@ -206,6 +212,23 @@ Every component uses a consistent **bright-top → saturated-bottom** two-stop g
 | <img src="icons/codes.png" width="44" /> | **Codes** | [`icons/codes.png`](icons/codes.png) | `rbxassetid://80522199510092` | Bonus giveaway icon |
 | <img src="icons/spin.png" width="44" /> | **Spin Wheel** | [`icons/spin.png`](icons/spin.png) | `rbxassetid://121315388696887` | Bonus giveaway icon |
 | <img src="icons/vip.png" width="44" /> | **VIP Crown** | [`icons/vip.png`](icons/vip.png) | `rbxassetid://111932772853292` | Bonus giveaway icon |
+
+---
+
+## 🎁 Blank UI Templates Pack
+
+Need custom buttons or windows for your own game? Drop any icon or text right onto these **20 blank transparent PNG templates** in Photoshop, Photopea, Canva, Figma, or Roblox Studio:
+
+<div align="center">
+  <img src="docs/templates_preview.png" alt="20 Blank Cartoon & Glass-Studded UI Templates" width="100%" />
+</div>
+
+| Category | Folder | Count | What's Included |
+| :--- | :--- | :---: | :--- |
+| **Slanted Buttons** | [`templates/buttons/`](templates/buttons) | `8` | Glossy studded skewed bases (`red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`, `pink`) |
+| **Wide Banners** | [`templates/banners/`](templates/banners) | `4` | Slanted pill banners (`red`, `gold`, `cyan`, `green`) |
+| **Glass Windows** | [`templates/panels/`](templates/panels) | `4` | Semi-transparent studded windows with ribbon headers (`cyan`, `purple`, `green`, `dark`) |
+| **Status Badges** | [`templates/badges/`](templates/badges) | `4` | Chunky glossy alert (`!`), add (`+`), checkmark (`✓`), and red dot badges |
 
 ---
 
