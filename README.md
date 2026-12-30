@@ -89,6 +89,7 @@ Trending_Studded_UI_Pack/
 │   ├── badges/                      # 4 status badges (!, +, check, red dot)
 │   ├── event_ui/                    # 10 striped headers, tabs, gloss-slash pills & toggles
 │   └── profile_group/               # 13 Profile & Group Reward templates (stat bars, 3D buttons, chips, ring)
+├── references/                      # 7 layout reference screenshots + placement guide README
 └── docs/
     ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 7-page editorial design system + templates & AI prompts
     ├── daily_rewards_showcase.jpg
@@ -243,6 +244,8 @@ Need custom buttons or windows for your own game? Drop any icon or text right on
 | **Status Badges** | [`templates/badges/`](templates/badges) | `4` | Chunky glossy alert (`!`), add (`+`), checkmark (`✓`), and red dot badges |
 | **Event / Quest / Settings** | [`templates/event_ui/`](templates/event_ui) | `10` | 4 diagonal-stripe headers (`red`, `orange`, `cyan`, `gold`), active/inactive pill tabs, gloss-slash `CLAIM` / `LOCKED` pills & sleek dark `ON`/`OFF` toggles |
 | **Profile & Group Reward** | [`templates/profile_group/`](templates/profile_group) | `13` | Green studded header, gold avatar ring, 5 glossy stat bars (`green`, `orange`, `blue`, `cyan`, `purple`), 3 thick-lipped 3D CTA buttons & 3 reward chips |
+
+> 👀 Not sure which template goes where? Check the **[`references/` placement guide](references/README.md)** with 7 annotated layout screenshots!
 
 ---
 
