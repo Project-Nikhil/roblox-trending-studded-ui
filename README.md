@@ -16,7 +16,7 @@
 [![Language](https://img.shields.io/badge/Language-Luau-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://luau.org/)
 [![Zero Lag](https://img.shields.io/badge/CanvasGroup-0_Used-22C55E?style=for-the-badge)](#performance--zindex-contract)
 [![Icons](https://img.shields.io/badge/Custom_Icons-7_Transparent_PNGs-F59E0B?style=for-the-badge)](#custom-cartoon-icon-library)
-[![Guide](https://img.shields.io/badge/Design_Guide-5--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
+[![Guide](https://img.shields.io/badge/Design_Guide-6--Page_PDF-7C3AED?style=for-the-badge)](docs/Studded_Cartoon_UI_Theme_Guide.pdf)
 [![License](https://img.shields.io/badge/License-MIT-111827?style=for-the-badge)](LICENSE)
 
 <br />
@@ -85,7 +85,7 @@ Trending_Studded_UI_Pack/
 │   ├── settings.png
 │   └── special.png
 └── docs/
-    ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 5-page visual spec + copy-paste prompt library
+    ├── Studded_Cartoon_UI_Theme_Guide.pdf   # 6-page editorial design system + AI prompt library
     ├── daily_rewards_showcase.jpg
     ├── ui_kit_modal.jpg
     ├── icons_preview.png
@@ -231,7 +231,7 @@ Layer z      →  Interactive Button  (TextButton · UIStroke Border · UICorner
 <div align="center">
 
 ### 📘 Want the Printable Design System & AI Prompt Library?
-Open **[`docs/Studded_Cartoon_UI_Theme_Guide.pdf`](docs/Studded_Cartoon_UI_Theme_Guide.pdf)** — 5 full pages of color swatches, anatomy breakdowns, motion specs, and copy-paste prompts.
+Open **[`docs/Studded_Cartoon_UI_Theme_Guide.pdf`](docs/Studded_Cartoon_UI_Theme_Guide.pdf)** — 6 full pages of dark-cover editorial polish, color swatches, embedded icon previews, motion specs, and copy-paste prompts.
 
 <br />
 
